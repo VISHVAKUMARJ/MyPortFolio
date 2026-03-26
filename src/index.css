@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better font */
+body {
+  font-family: "Inter", sans-serif;
+}
